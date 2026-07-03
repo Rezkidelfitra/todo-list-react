@@ -1,0 +1,1 @@
+export default function App(){return <h1>Template Todo React</h1>}

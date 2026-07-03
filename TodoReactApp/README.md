@@ -1,0 +1,1 @@
+This is a starter template. Install Vite React and Tailwind before running.
